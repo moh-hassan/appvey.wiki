@@ -11,4 +11,8 @@
 -  -j, --json           File name that contain environment json string. Only Env arguments or Json option is allowed
   
 - [Common options for all commands](common)  
+
+**Note:**
+
+The different ways to enter token/account, read [How to login](<How to login>)
   

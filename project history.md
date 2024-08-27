@@ -10,5 +10,9 @@
 -  --start-build-id     Start build id
 -  -d, --delete         Delete both failed and cancelled builds. [default: False]
 - [Common options for all commands](common)  
-  
+
+**Note:**
+
+The different ways to enter token/account, read [How to login](<How to login>)
+   
   

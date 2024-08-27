@@ -1,6 +1,9 @@
 
 * [[Home]]
 * [[Features]]
+* [[How to login]]
+* [[How to login using proxy]]
+* [[Common options|common]]
 
 # Available Commands
 ## Build Commands
@@ -12,8 +15,8 @@
 * [[\<build delete> : Delete build|build delete]]
 
 ## Download Commands
-* [[\<download build artifacts> : Download build artifacts|build download artifacts]]
-* [[\<download build log> : Download build log|build download log]]
+* [[\<build download artifacts> : Download build artifacts|build download artifacts]]
+* [[\<build download log> : Download build log|build download log]]
 
 
 ## Project Commands

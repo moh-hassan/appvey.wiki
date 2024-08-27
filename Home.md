@@ -2,6 +2,8 @@
 
 **Appvey** Work seamlessly with Appveyor CI/CD from the command line, helping users to maintain appveyor projects and run builds using Appveyor REST API.
 
+<img src="images/demo.gif" alt="project-last-build" width="75%"/>
+
 ## Install and Usage
 
  Install from nuget gallery, run the command:
@@ -11,7 +13,24 @@ dotnet tool install --global appvey
 ### How to use:
 Run the commands as described in [wiki pages](https://github.com/moh-hassan/appvey/wiki):
 
-	   
+
+## Example
+- Show project history, using auto loging
+
+```
+appvey project history --slug o2pgen-deploy
+```
+
+- Show project history, by entering token and account
+
+```
+appvey project history --slug o2pgen-deploy -t my_token -a my_account
+```
+
+**Note:**
+
+The different ways to enter token/account, read [How to login](<How to login>)
+
 ### How to get help:
 - type: `appvey build -?` to show all available build commands.
 - Type `appvey build start -?` to show all available commands of build start.
