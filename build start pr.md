@@ -10,8 +10,13 @@
 -  -s, --slug           Project slug [required]
 - [Common options for all commands](common)  
 
+### Example
 
-**Note:**
+```ps
+Appvey build start pr  --slug cloudbuilder  123
+```
 
-The different ways to enter token/account, read [How to login](<How to login>)
+### See also
+
+[How to login](<How to login>)
  

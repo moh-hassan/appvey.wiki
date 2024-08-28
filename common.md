@@ -7,3 +7,37 @@
 -  -s, --save           File to save output response.
 -  -o, --output         File to save screen output.
 -  -?, -h, --help       Show help and usage information
+
+### Examples:
+1- Save the response json of a command:
+
+```ps
+appvey project history --slug cloudbuilder --save c:\appveyor\project_history.json
+```
+
+[Show sample output](data/project-last-build.json)
+
+----------
+
+2- Save the screen output of a command:
+
+```ps
+appvey project history --slug cloudbuilder --output c:\appveyor\project_history_out.json
+```
+
+[Show sample output](data/project-last-build-out.txt)
+
+----------------
+3- Verbose and save the screen output of a command:
+
+```ps
+appvey project history --slug cloudbuilder --save c:\appveyor\project_history.json --verbose
+```
+
+[Show sample output](data/project-last-build-out2.txt)
+
+### See Also
+- [How to login](<How to login>)
+
+- [How to login using proxy](<How to login using proxy>)
+

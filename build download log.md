@@ -7,12 +7,23 @@
 ### Options:
   - -s, --slug           Slug name [required]
   - -j, --job-id         Build JobId
-  - -b, --build-version  Build version. Both job-id and build-version are mutually exclusive.
-
+  - -b, --version  Build version. Both job-id and build-version are mutually exclusive.
  
 - [Common options for all commands](common)  
 
-**Note:**
+**NOTE**
+>Only --version or --Job-id are allowed. 
 
-The different ways to enter token/account, read [How to login](<How to login>)
+
+### Example
+
+```ps
+Appvey build download log --slug cloudbuilder  --version 1.2.3
+
+Appvey build download log --slug cloudbuilder  --build-id 123456
+
+```
+
+### See also:
+ [How to login](<How to login>)
  

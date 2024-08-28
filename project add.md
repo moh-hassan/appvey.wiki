@@ -11,6 +11,13 @@ Options:
 - [Common options for all commands](common)  
  
 
+### Example
+```
+# Assume auto login
+
+Appvey project add -p github  my_appvey
+```
+
 **Note:**
 
 The different ways to enter token/account, read [How to login](<How to login>)

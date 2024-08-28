@@ -1,0 +1,145 @@
+{
+  "project": {
+    "projectId": 1061992,
+    "accountId": 39494,
+    "accountName": "moh-hassan",
+    "builds": [],
+    "name": "cloudbuilder",
+    "slug": "cloudbuilder",
+    "repositoryType": "gitHub",
+    "repositoryScm": "git",
+    "repositoryName": "moh-hassan/cloudbuilder",
+    "repositoryBranch": "master",
+    "isPrivate": false,
+    "isGitHubApp": false,
+    "skipBranchesWithoutAppveyorYml": false,
+    "enableSecureVariablesInPullRequests": false,
+    "enableSecureVariablesInPullRequestsFromSameRepo": false,
+    "enableDeploymentInPullRequests": false,
+    "saveBuildCacheInPullRequests": false,
+    "rollingBuilds": false,
+    "rollingBuildsDoNotCancelRunningBuilds": false,
+    "rollingBuildsOnlyForPullRequests": false,
+    "alwaysBuildClosedPullRequests": false,
+    "tags": "",
+    "nuGetFeed": {
+      "nuGetFeedId": 1085553,
+      "id": "cloudbuilder-km6fgd00hsxm",
+      "name": "Project cloudbuilder",
+      "accountId": 39494,
+      "projectId": 1061992,
+      "isPrivateProject": false,
+      "publishingEnabled": false,
+      "created": "2024-08-11T08:04:04.5025523+03:00"
+    },
+    "securityDescriptor": {
+      "accessRightDefinitions": [
+        {
+          "name": "View",
+          "description": "View"
+        },
+        {
+          "name": "RunBuild",
+          "description": "Run build"
+        },
+        {
+          "name": "Update",
+          "description": "Update settings"
+        },
+        {
+          "name": "Delete",
+          "description": "Delete project"
+        }
+      ],
+      "roleAces": [
+        {
+          "roleId": 66542,
+          "name": "Administrator",
+          "isAdmin": true,
+          "accessRights": [
+            {
+              "name": "View",
+              "allowed": true
+            },
+            {
+              "name": "RunBuild",
+              "allowed": true
+            },
+            {
+              "name": "Update",
+              "allowed": true
+            },
+            {
+              "name": "Delete",
+              "allowed": true
+            }
+          ]
+        },
+        {
+          "roleId": 66543,
+          "name": "User",
+          "isAdmin": false,
+          "accessRights": [
+            {
+              "name": "View"
+            },
+            {
+              "name": "RunBuild"
+            },
+            {
+              "name": "Update"
+            },
+            {
+              "name": "Delete"
+            }
+          ]
+        }
+      ]
+    },
+    "disablePushWebhooks": false,
+    "disablePullRequestWebhooks": false,
+    "created": "2024-08-11T08:04:03.4400458+03:00"
+  },
+  "build": {
+    "buildId": 50383549,
+    "projectId": 0,
+    "jobs": [
+      {
+        "jobId": "qyl7b927r5je9j1c",
+        "name": "",
+        "osType": "Windows",
+        "allowFailure": false,
+        "messagesCount": 0,
+        "compilationMessagesCount": 0,
+        "compilationErrorsCount": 0,
+        "compilationWarningsCount": 0,
+        "testsCount": 0,
+        "passedTestsCount": 0,
+        "failedTestsCount": 0,
+        "artifactsCount": 0,
+        "status": "success",
+        "started": "2024-08-11T08:23:11.352761+03:00",
+        "finished": "2024-08-11T08:24:00.168695+03:00",
+        "created": "2024-08-11T08:22:07.75488+03:00",
+        "updated": "2024-08-11T08:24:00.168695+03:00"
+      }
+    ],
+    "buildNumber": 4,
+    "version": "1.0.0-dev-4",
+    "message": "Add vs2022 solution",
+    "branch": "master",
+    "isTag": false,
+    "commitId": "4cdc33206daa82b4a186230dedb518c88177ce30",
+    "authorName": "Mohamed Hassan",
+    "authorUsername": "moh-hassan",
+    "committerName": "Mohamed Hassan",
+    "committerUsername": "moh-hassan",
+    "committed": "2024-07-01T15:01:05+03:00",
+    "messages": [],
+    "status": "success",
+    "started": "2024-08-11T08:23:11.352761+03:00",
+    "finished": "2024-08-11T08:24:00.1843542+03:00",
+    "created": "2024-08-11T08:22:07.0829981+03:00",
+    "updated": "2024-08-11T08:24:00.1843542+03:00"
+  }
+}

@@ -1,0 +1,18 @@
+Appvey 1.0.0+642c9f1
+
+Reading 'Token' from Environment Variable.
+Reading 'Account' from Environment Variable.
+Success Response. The StatusCode: 200 (OK)
+
+Output response:
+Response summary:
+Project Slug: cloudbuilder
+Branch: master
+BuildId: 50383549
+Version: 1.0.0-dev-4
+JobId: qyl7b927r5je9j1c
+CommitId: 4cdc33206daa82b4a186230dedb518c88177ce30
+IsTag: False
+Status: success
+Created: 11/08/2024 08:22:07
+

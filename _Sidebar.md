@@ -4,6 +4,8 @@
 * [[How to login]]
 * [[How to login using proxy]]
 * [[Common options|common]]
+* [[ Using response files|response file]]
+
 
 # Available Commands
 ## Build Commands

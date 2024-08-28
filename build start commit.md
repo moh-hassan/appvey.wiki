@@ -1,5 +1,5 @@
 
-## commit: Start build of specific branch commit
+## Start build of specific branch commit
 
 ### Usage:
   Appvey build start commit \<commit-id> [options]
@@ -15,7 +15,18 @@
 - [Common options for all commands](common)  
 
 
-**Note:**
+### Example
 
-The different ways to enter token/account, read [How to login](<How to login>)
- 
+```ps
+Appvey build start commit --slug cloudbuilder a1b2c3e4 
+
+```
+
+
+### See also
+
+- [build start recent](<build start recent>) 
+- [How to login](<How to login>)
+- [project history](<project history>)
+- [project last-build](<project last-build>)
+

@@ -11,6 +11,12 @@
 - [Common options for all commands](common)  
 
 
+### Example
+```
+# Assume auto login
+Appvey project build-version -s cloudbuilder 1.2.3
+```
+
 **Note:**
 
 The different ways to enter token/account, read [How to login](<How to login>)

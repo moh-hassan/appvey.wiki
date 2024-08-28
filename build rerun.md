@@ -12,8 +12,13 @@
 
 - [Common options for all commands](common)  
 
+### Example
+```ps
+Appvey build rerun 123456
+```
 
-**Note:**
+### See also
 
-The different ways to enter token/account, read [How to login](<How to login>)
+[How to login](<How to login>)
+
  

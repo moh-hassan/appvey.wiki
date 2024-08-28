@@ -12,6 +12,12 @@
   - [Common options for all commands](common)  
 
 
-**Note:**
+### Example
 
-The different ways to enter token/account, read [How to login](<How to login>)
+```
+ Appvey build cancel  --slug cloudbuilder 1.2.3-beta4
+```
+
+### See also
+
+[How to login](<How to login>)

@@ -12,6 +12,11 @@
 - [Common options for all commands](common)
 
 
-**Note:**
+### Example
+Using auto login method:
+```
+Appvey build delete 123456
+```
 
-The different ways to enter token/account, read [How to login](<How to login>)
+### See also
+[How to login](<How to login>)

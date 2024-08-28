@@ -14,18 +14,24 @@ dotnet tool install --global appvey
 Run the commands as described in [wiki pages](https://github.com/moh-hassan/appvey/wiki):
 
 
-## Example
-- Show project history, using auto loging
+## Examples:
+- Show project history, using auto loging and allow deleting failed and cancelled builds
 
 ```
-appvey project history --slug o2pgen-deploy
+appvey project history --slug cloudbuilder --delete
 ```
+
+![download list](images/project-history-del.png)
+
+-----------
 
 - Show project history, by entering token and account
 
 ```
-appvey project history --slug o2pgen-deploy -t my_token -a my_account
+appvey project history --slug cloudbuilder -t my_token -a my_account
 ```
+
+------------
 
 **Note:**
 
