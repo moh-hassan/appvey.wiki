@@ -96,12 +96,12 @@ Enter token:***************
 
 - use pipe input 
 
-if user  can get the token from an application that store and retrieve passwords and dump the token in console, use dash ```-``` as a value
+if user  can get the token from an application that store and retrieve secured passwords and dump the token in console, use dash ```-``` as a value.
 
 ### Example 6
-
+Secure store tokens in encrypted form. It retrieve token by its label and pipe the token to appvey by symbol ```|``` :
 ```
-mystore.exe | appvey --token -
+secure get -s secrets.json appveyor -p Pa$$w0rd | appvey project list  -t - 
 ```
 
 - If the token is stored in environment variable ```APPVEYOR_TOKEN``` , user need not to enter the token for any command.

@@ -52,12 +52,18 @@ create a response file named recent.rsp in a folder 'appveyor' to run the most r
 The contents of the file recent.rsp:
 ```
 # token and account are stored in environment variables or 
-# stored in other response file named token.rsp
-
 build recent --slug cloudbuilder 
+
+# use other response file @token.rsp
 build recent --slug cloudbuilder @token.rsp 
 
 ```
+The contents of token.rsp file:
+```
+--token v2.12abc3
+--account my_account
+```
+
 To use the response file:
 
 ```

@@ -4,7 +4,9 @@
   Appvey build start recent [<environment-variables>...] [options]
 
 ### Arguments:
-  \<environment-variables>  Environment variables
+  \<environment-variables>  The list of key/value pairs separated by space. Every variable should be in the form:  <varName:value> OR
+  use file with @ prefix <@filename> containing key/value pairs.
+
 
 ### Options:
 -  -s, --slug           Project slug [required]
@@ -18,12 +20,28 @@
 
 
 ### Examples:
-Assuming user set the environment variables to [auto login](<How to login>)
+All examples is using [auto login](<How to login>)
 
+#### Example 1: without environment variables and browse build page:
 ```ps
-Appvey build start recent --slug cloudbuilder
+Appvey build start recent --slug myproject --browse
 ```
+----------
+#### Example 2: using environment variables:
+```ps
+Appvey build start recent --slug myproject --browse  var1:value1  var2:value2
+```
+-----
+#### Example 3: using environment variables stored in [response file](<response file>):
+Create file named myenv.txt like:
 
+```
+  REQUEST_ID:aa-bb-cc
+  ARTIFACT_PATH:build/artifacts
+```
+```ps
+Appvey build start recent --slug myproject --browse  @myenv.txt
+```
 --------
 
 - User can browse the build page by using the option ```--browse```
